@@ -1,0 +1,16 @@
+# 用户自备素材（含版权的人物图/壁纸），只保留占位说明
+assets/*
+!assets/.gitkeep
+
+# 个人配置与运行日志
+config.json
+*.log
+
+# 打包产物
+*.ocskin
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,32 @@
+MIT License
+
+Copyright (c) 2026 grey-wind-terminal contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+素材说明（不属于上述 MIT 授权范围）
+
+1. `theme/assets.example/` 下的几何图标与占位图由本项目脚本生成
+   （见 `tools/make-assets.py`），随 MIT 授权一并分发。
+2. 本项目**不包含**任何人物立绘、二次元插画、游戏壁纸或第三方字体。
+   这些素材需使用者自备，并自行确认授权；本项目不对其版权负责。
+3. 本项目不使用、不复制 OpenAI、Paradox Interactive 或任何第三方的
+   商标、源代码或美术资源。

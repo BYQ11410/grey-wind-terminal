@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 4,
+  "kind": "theme",
+  "appearance": "dark",
+  "id": "grey-wind-terminal",
+  "name": "灰风·虚境终端",
+  "description": "深空终端主题：暗色星港壁纸、帝国金标题、右侧星区状态面板（人物竖幅 / 实时监控 / 月历 / 事件流）。",
+  "version": "1.5.0",
+  "author": "grey-wind-terminal",
+  "assets": {
+    "background": "assets.example/background.jpg",
+    "profileAvatar": "assets.example/profile-avatar.jpg",
+    "suggestionIcons": {
+      "card1": "assets.example/suggestion-card1.png",
+      "card2": "assets.example/suggestion-card2.png",
+      "card3": "assets.example/suggestion-card3.png",
+      "card4": "assets.example/suggestion-card4.png"
+    },
+    "projectIcons": [
+      "assets.example/project-icon.png",
+      "assets.example/suggestion-card2.png",
+      "assets.example/suggestion-card3.png",
+      "assets.example/suggestion-card4.png"
+    ],
+    "decorations": {
+      "corner": "assets.example/deco-corner.png",
+      "vertical": "assets.example/deco-vertical.png",
+      "emblem": "assets.example/deco-emblem.png"
+    }
+  },
+  "colors": {
+    "accent": "#E0B75E",
+    "secondary": "#7FA8D9",
+    "text": "#E8EEF7",
+    "textSecondary": "#C6D2E6",
+    "muted": "#8C9AB4",
+    "panel": "#0B1020",
+    "border": "rgba(224,183,94,0.38)",
+    "link": "#9CC4F0",
+    "inputText": "#F2F6FF",
+    "placeholder": "#7E8CA6",
+    "codeText": "#DCE6F5",
+    "success": "#6FCF97",
+    "warning": "#F2C14E",
+    "danger": "#E05A5A",
+    "info": "#6FB3E0"
+  },
+  "typography": {
+    "uiFamily": "Microsoft YaHei UI",
+    "uiSize": 14,
+    "uiWeight": 500,
+    "codeFamily": "Cascadia Code",
+    "codeSize": 13,
+    "codeWeight": 400,
+    "displayFamily": "Microsoft YaHei UI",
+    "displaySize": 40,
+    "displayWeight": 600,
+    "displayLineHeight": 1.38,
+    "displayLetterSpacing": 0.03,
+    "lineHeight": 1.55,
+    "scale": 1
+  },
+  "background": {
+    "positionX": 0.5,
+    "positionY": 0.46,
+    "scale": 1,
+    "blur": 0,
+    "brightness": 1,
+    "overlay": 0.22,
+    "safeArea": "none",
+    "taskMode": "full",
+    "taskOpacity": 0.55
+  },
+  "surfaces": {
+    "baseOpacity": 0.32,
+    "elevatedOpacity": 0.72,
+    "terminalOpacity": 0.85,
+    "blur": 0
+  },
+  "decorations": [
+    {
+      "type": "sparkles",
+      "enabled": true,
+      "intensity": 0.3,
+      "placement": "background",
+      "opacity": 0.6,
+      "scale": 1
+    }
+  ],
+  "layout": {
+    "heroHeight": 360,
+    "cardColumns": 4,
+    "composerWidth": 0.74,
+    "sidebarDensity": "comfortable",
+    "moduleGap": 16,
+    "modules": [
+      { "id": "sidebar", "order": 0, "visible": true, "size": "regular", "align": "stretch", "spacing": 12 },
+      { "id": "topbar", "order": 1, "visible": true, "size": "regular", "align": "stretch", "spacing": 12 },
+      { "id": "hero", "order": 2, "visible": true, "size": "expanded", "align": "stretch", "spacing": 16 },
+      { "id": "suggestions", "order": 3, "visible": true, "size": "regular", "align": "stretch", "spacing": 16 },
+      { "id": "project-picker", "order": 4, "visible": true, "size": "regular", "align": "stretch", "spacing": 16 },
+      { "id": "composer", "order": 5, "visible": true, "size": "regular", "align": "center", "spacing": 12 },
+      { "id": "task-background", "order": 6, "visible": true, "size": "regular", "align": "stretch", "spacing": 0 },
+      { "id": "content-layer", "order": 7, "visible": true, "size": "regular", "align": "stretch", "spacing": 12 }
+    ]
+  },
+  "rights": {
+    "licenseId": "MIT",
+    "attribution": "代码与几何素材为 MIT；人物与壁纸需使用者自备",
+    "localOnly": true
+  },
+  "interfaceImages": {
+    "profileAvatarSize": 28,
+    "suggestionIconSize": 32,
+    "projectIconSize": 18
+  },
+  "home": {
+    "welcome": {
+      "localized": {
+        "zh-CN": { "lines": ["「{projectName}」已接入星区网络，", "指挥官，请下达指令。"] },
+        "en": { "lines": ["Sector network linked: \"{projectName}\".", "Commander, awaiting your orders."] }
+      },
+      "layout": {
+        "anchor": "top-left",
+        "positionX": 0.055,
+        "positionY": 0.30,
+        "width": 0.62,
+        "textAlign": "left",
+        "hideNativeIcon": true
+      }
+    }
+  },
+  "composition": {
+    "layers": [
+      {
+        "id": "corner",
+        "asset": { "kind": "decoration", "assetKey": "corner" },
+        "surface": "home-hero",
+        "anchor": "top-left",
+        "positionX": 0.03,
+        "positionY": 0.05,
+        "width": 0.07,
+        "opacity": 0.85,
+        "rotation": 0,
+        "required": true
+      },
+      {
+        "id": "vertical",
+        "asset": { "kind": "decoration", "assetKey": "vertical" },
+        "surface": "viewport",
+        "anchor": "top-right",
+        "positionX": 0.985,
+        "positionY": 0.10,
+        "width": 0.012,
+        "opacity": 0.8,
+        "rotation": 0,
+        "required": true
+      },
+      {
+        "id": "emblem",
+        "asset": { "kind": "decoration", "assetKey": "emblem" },
+        "surface": "viewport",
+        "anchor": "bottom-right",
+        "positionX": 0.975,
+        "positionY": 0.93,
+        "width": 0.08,
+        "opacity": 0.75,
+        "rotation": 0,
+        "required": true
+      }
+    ]
+  }
+}

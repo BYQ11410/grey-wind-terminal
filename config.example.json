@@ -1,0 +1,10 @@
+{
+  "cdpPort": 9223,
+  "nodePath": "node",
+  "appxPackage": "OpenAI.Codex",
+  "assetsDir": "../assets",
+  "railWidth": 268,
+  "graceSeconds": 12,
+  "cooldownSeconds": 40,
+  "maxAttempts": 4
+}
