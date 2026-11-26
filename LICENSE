@@ -26,7 +26,7 @@ SOFTWARE.
 
 1. `theme/assets.example/` 下的几何图标与占位图由本项目脚本生成
    （见 `tools/make-assets.py`），随 MIT 授权一并分发。
-2. 本项目**不包含**任何人物立绘、二次元插画、游戏壁纸或第三方字体。
-   这些素材需使用者自备，并自行确认授权；本项目不对其版权负责。
-3. 本项目不使用、不复制 OpenAI、Paradox Interactive 或任何第三方的
-   商标、源代码或美术资源。
+2. `assets/` 与 `theme/assets.example/` 中的主题图像素材由项目维护者提供，
+   并声明可用于本项目的分发与演示。若你要再分发这些图像，请自行确认适用授权。
+3. 本项目不复制 OpenAI、Paradox Interactive 或任何第三方的源代码、商标或美术资源；
+   不对任何第三方品牌存在关联或背书。

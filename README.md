@@ -6,8 +6,12 @@
 > **这不是官方或授权工具。** 本项目只修改**本地客户端的渲染**，不触碰服务端、
 > 不绕过付费、不读取聊天内容。修改客户端可能违反服务条款，使用前请自行判断风险。
 
-> 预览截图未随仓库分发——截图里含人物素材，版权不清晰。
-> 想看效果请把自备素材放进 `assets/` 后运行，或参考 `docs/原理.md` 的版式说明。
+![界面效果](docs/preview.png)
+
+法医级细节说明：右侧「星区状态」面板里的 CPU / 内存 / 磁盘 / GPU / 上下行
+全部来自 Windows 性能计数器，不是装饰数据。
+
+![右侧面板特写](docs/preview-rail.png)
 
 ---
 
@@ -65,19 +69,24 @@ Copy-Item config.example.json config.json
 | `appxPackage` | 客户端 Appx 包名，用 `Get-AppxPackage *Codex*` 查 |
 | `assetsDir` | 自备素材目录，默认 `../assets`（相对 `src/`） |
 
-### 3. 放素材
+### 3. 素材
 
-仓库**不含**人物立绘与壁纸。把你的图放到 `assets/`：
+仓库**已包含**可直接使用的主题素材（`assets/` 与 `theme/assets.example/`），
+克隆后无需额外准备即可运行。
 
-```
-assets/
-├── background.jpg     壁纸（建议 ≥1920×1080）
-├── banner-face.jpg    右侧面板顶部竖幅（建议竖构图）
-├── profile-avatar.jpg 账户头像
-└── deco-*.png         可选：覆盖仓库自带的几何装饰
-```
+`assets/` 里可以替换成你自己的图：
 
-没有素材也能跑——会自动回退到 `theme/assets.example/` 的占位图。
+| 文件 | 用途 | 建议尺寸 |
+|---|---|---|
+| `background.jpg` | 壁纸 | ≥1920×1080 |
+| `banner-face.jpg` | 右侧面板顶部竖幅 | 竖构图 |
+| `profile-avatar.png` | 账户头像 | 256×256 |
+| `deco-*.png` | 几何装饰，可覆盖 | — |
+
+仓库还附带两张备选壁纸：`background-city.jpg`（星港远景）、
+`background-pad.jpg`（发射塔），在 `src/inject.mjs` 里改 `BG` 常量即可切换。
+
+素材缺失时会自动回退到 `theme/assets.example/` 的程序生成占位图。
 
 ### 4. 运行
 
@@ -173,7 +182,7 @@ theme/             OpenChatGPTSkin Schema v4 主题（可选，给现成工具�
 theme/assets.example/  占位素材（MIT）
 tools/make-assets.py   占位素材生成脚本
 docs/原理.md        CDP 注入原理与关键选择器
-docs/素材与授权.md  素材边界说明
+docs/素材与授权.md  素材来源与授权说明
 ```
 
 ---
@@ -210,6 +219,7 @@ button[aria-label="打开个人资料菜单"]   // 账户头像
 
 ## 免责声明
 
-本项目与 OpenAI、Paradox Interactive 及各素材权利方均无关联。
+本项目与 OpenAI、Paradox Interactive 均无关联。
+仓库内主题素材由项目维护者提供，其授权情况见 [docs/素材与授权.md](docs/素材与授权.md)。
 仅供学习与个人美化使用；因使用本项目导致的账号风险、条款违规或版权纠纷，
 由使用者自行承担。
